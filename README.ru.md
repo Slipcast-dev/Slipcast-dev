@@ -96,7 +96,7 @@ Python · AsyncIO · CLI-утилиты · API-интеграции · Сист�
 - [VibeWave](https://github.com/Slipcast-dev/VibeWave) — Ретро-аудиоплеер для macOS в стиле Windows 95: MP3, FLAC, Ogg Opus/Vorbis, AAC/M4A, WAV, AIFF · Retro Windows 95–style audio player for macOS. Apple Silicon + Intel, 10-band EQ, ReplayGain, gapless, RU/EN, auto-update. · `Swift` · звёзды: 0 · push: 2026-11-25
 - [Grizzly](https://github.com/Slipcast-dev/Grizzly) — Fast, calm reader and editor for Markdown, text and source code — tags, spell check \(RU/EN\), syntax highlighting, in-app updates; native macOS app and portable Windows build · `Swift` · звёзды: 0 · push: 2026-11-24
 
-_Обновлено автоматически: 2026-11-29 13:29 UTC_
+_Обновлено автоматически: 2026-11-30 15:37 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
