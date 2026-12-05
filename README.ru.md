@@ -96,7 +96,7 @@ Python · AsyncIO · CLI-утилиты · API-интеграции · Сист�
 - [DragonMacros](https://github.com/Slipcast-dev/DragonMacros) — Native macOS hotkey utility: launch apps and open links with global keyboard shortcuts. Swift + AppKit, Russian and English UI. · `Swift` · звёзды: 0 · push: 2026-11-26
 - [Rdragon-K530RGB-Keyboard-Port](https://github.com/Slipcast-dev/Rdragon-K530RGB-Keyboard-Port) — K530 Lighting — управление подсветкой Redragon K530 RGB на macOS \(Intel и Apple Silicon\): режим, яркость, скорость, цвет из строки меню · `Swift` · звёзды: 0 · push: 2026-11-25
 
-_Обновлено автоматически: 2026-12-04 05:18 UTC_
+_Обновлено автоматически: 2026-12-05 13:27 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
