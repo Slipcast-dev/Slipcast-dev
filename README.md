@@ -96,7 +96,7 @@ Updated daily from public, non-archived repositories, excluding forks. Ordered b
 - [DragonMacros](https://github.com/Slipcast-dev/DragonMacros) — Native macOS hotkey utility: launch apps and open links with global keyboard shortcuts. Swift + AppKit, Russian and English UI. · `Swift` · stars: 0 · pushed: 2026-11-26
 - [Rdragon-K530RGB-Keyboard-Port](https://github.com/Slipcast-dev/Rdragon-K530RGB-Keyboard-Port) — K530 Lighting — управление подсветкой Redragon K530 RGB на macOS \(Intel и Apple Silicon\): режим, яркость, скорость, цвет из строки меню · `Swift` · stars: 0 · pushed: 2026-11-25
 
-_Updated automatically: 2026-12-06 13:37 UTC_
+_Updated automatically: 2026-12-07 15:35 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
