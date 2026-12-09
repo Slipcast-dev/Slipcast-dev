@@ -89,14 +89,14 @@ Updated daily from public, non-archived repositories, excluding forks. Ordered b
 
 <!-- LATEST-PROJECTS-START -->
 
-- [Grizzly](https://github.com/Slipcast-dev/Grizzly) — Fast, calm reader and editor for Markdown, text and source code — tags, spell check \(RU/EN\), syntax highlighting, in-app updates; native macOS app and portable Windows build · `Swift` · stars: 0 · pushed: 2026-12-08
-- [Slipcast-dev.github.io](https://github.com/Slipcast-dev/Slipcast-dev.github.io) — Bilingual terminal-style portfolio: AI, automation, applications and websites. Automated public project updates. · `HTML` · stars: 0 · pushed: 2026-12-08
-- [translator-Koto](https://github.com/Slipcast-dev/translator-Koto) — Koto · Slipcast-Dev — переводчик macOS / native macOS translator. Selection, OCR, Apple Translation &amp; optional Qwen, Chrome &amp; Safari. RU/EN docs. Apple Silicon alpha. · `Swift` · stars: 3 · pushed: 2026-12-06
-- [hydra](https://github.com/Slipcast-dev/hydra) — Приложение для скачивания видео и аудио с YouTube, Instagram, TikTok, X, Threads и других платформ. · `TypeScript` · stars: 0 · pushed: 2026-12-02
-- [DragonMacros](https://github.com/Slipcast-dev/DragonMacros) — Native macOS hotkey utility: launch apps and open links with global keyboard shortcuts. Swift + AppKit, Russian and English UI. · `Swift` · stars: 0 · pushed: 2026-11-26
-- [Rdragon-K530RGB-Keyboard-Port](https://github.com/Slipcast-dev/Rdragon-K530RGB-Keyboard-Port) — K530 Lighting — управление подсветкой Redragon K530 RGB на macOS \(Intel и Apple Silicon\): режим, яркость, скорость, цвет из строки меню · `Swift` · stars: 0 · pushed: 2026-11-25
+- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac and iPad \(app\) + plugins: Web Clipper, GitHub sync. Downloads for Apple silicon macOS 15+ and iPadOS 18+ · `N/A` · stars: 0 · pushed: 2026-12-09
+- [MindNotes-Agents](https://github.com/Slipcast-dev/MindNotes-Agents) — MindNotes Agents — MCP plugin that lets AI agents on your Mac work with MindNotes · `Swift` · stars: 0 · pushed: 2026-12-09
+- [MindNotes-Apple-Silicon](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon) — MindNotes — a personal local knowledge base for Apple silicon Macs: pages, block editor, Notion-style databases. Личная локальная база знаний для Mac на Apple Silicon. arm64, macOS 15+ · `Swift` · stars: 0 · pushed: 2026-12-09
+- [MindNotes-GitHub](https://github.com/Slipcast-dev/MindNotes-GitHub) — GitHub for MindNotes: sync a MindNotes section with a GitHub repository \(macOS menu bar plugin\) · `Swift` · stars: 0 · pushed: 2026-12-09
+- [MindNotes-iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone) — MindNotes for iPhone — pages, block editor, Notion-style databases and Lock Screen widgets; syncs with MindNotes for Mac and iPad · База знаний для iPhone. iOS 26+ · `Swift` · stars: 0 · pushed: 2026-12-09
+- [MindNotes-iPad](https://github.com/Slipcast-dev/MindNotes-iPad) — MindNotes for iPad — pages, block editor, Notion-style databases and Apple Pencil handwriting; syncs with MindNotes for Mac · База знаний для iPad с Apple Pencil. iPadOS 18+ · `Swift` · stars: 0 · pushed: 2026-12-09
 
-_Updated automatically: 2026-12-08 15:36 UTC_
+_Updated automatically: 2026-12-09 17:58 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
