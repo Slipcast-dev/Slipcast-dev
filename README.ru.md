@@ -96,7 +96,7 @@ Python · AsyncIO · CLI-утилиты · API-интеграции · Сист�
 - [translator-Koto](https://github.com/Slipcast-dev/translator-Koto) — Koto · Slipcast-Dev — переводчик macOS / native macOS translator. Selection, OCR, Apple Translation &amp; optional Qwen, Chrome &amp; Safari. RU/EN docs. Apple Silicon alpha. · `Swift` · звёзды: 3 · push: 2026-12-06
 - [hydra](https://github.com/Slipcast-dev/hydra) — Приложение для скачивания видео и аудио с YouTube, Instagram, TikTok, X, Threads и других платформ. · `TypeScript` · звёзды: 0 · push: 2026-12-02
 
-_Обновлено автоматически: 2026-12-10 19:48 UTC_
+_Обновлено автоматически: 2026-12-11 20:59 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
