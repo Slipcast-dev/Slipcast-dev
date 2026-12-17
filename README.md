@@ -96,7 +96,7 @@ Updated daily from public, non-archived repositories, excluding forks. Ordered b
 - [VetPassport](https://github.com/Slipcast-dev/VetPassport) — Digital Veterinary Pet Passport for iPhone 12+ \(SwiftUI, offline-first, unsigned IPA for free sideloading\) \| Электронный ветпаспорт питомца · `Swift` · stars: 0 · pushed: 2026-12-10
 - [VibeWave](https://github.com/Slipcast-dev/VibeWave) — Ретро-аудиоплеер для macOS в стиле Windows 95: MP3, FLAC, Ogg Opus/Vorbis, AAC/M4A, WAV, AIFF · Retro Windows 95–style audio player for macOS. Apple Silicon + Intel, 10-band EQ, ReplayGain, gapless, RU/EN, auto-update. · `Swift` · stars: 0 · pushed: 2026-12-09
 
-_Updated automatically: 2026-12-16 15:27 UTC_
+_Updated automatically: 2026-12-17 11:00 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
