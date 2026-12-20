@@ -89,14 +89,14 @@ Python · AsyncIO · CLI-утилиты · API-интеграции · Сист�
 
 <!-- LATEST-PROJECTS-START -->
 
-- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac, iPad and iPhone + plugins: MindNotes Web Clipper, MindNotes GitHub, MindNotes Agents. Downloads for Apple silicon macOS 15+, iPadOS 18+ and iOS 26+ · `N/A` · звёзды: 1 · push: 2026-12-18
+- [translator-Koto](https://github.com/Slipcast-dev/translator-Koto) — Koto · Slipcast-Dev — переводчик macOS / native macOS translator. Selection, OCR, Apple Translation &amp; optional Qwen, Chrome &amp; Safari. RU/EN docs. Apple Silicon alpha. · `Swift` · звёзды: 3 · push: 2026-12-20
+- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac, iPad and iPhone + plugins: MindNotes Web Clipper, MindNotes GitHub, MindNotes Agents. Downloads for Apple silicon macOS 15+, iPadOS 18+ and iOS 26+ · `N/A` · звёзды: 1 · push: 2026-12-19
 - [Slipcast-dev.github.io](https://github.com/Slipcast-dev/Slipcast-dev.github.io) — Bilingual terminal-style portfolio: AI, automation, applications and websites. Automated public project updates. · `HTML` · звёзды: 0 · push: 2026-12-18
 - [Grizzly](https://github.com/Slipcast-dev/Grizzly) — Fast, calm reader and editor for Markdown, text and source code — tags, wikilinks, full-text search, syntax highlighting; native macOS app, portable Windows &amp; Linux builds · `Swift` · звёзды: 0 · push: 2026-12-15
-- [translator-Koto](https://github.com/Slipcast-dev/translator-Koto) — Koto · Slipcast-Dev — переводчик macOS / native macOS translator. Selection, OCR, Apple Translation &amp; optional Qwen, Chrome &amp; Safari. RU/EN docs. Apple Silicon alpha. · `Swift` · звёзды: 3 · push: 2026-12-13
 - [VetPassport](https://github.com/Slipcast-dev/VetPassport) — Digital Veterinary Pet Passport for iPhone 12+ \(SwiftUI, offline-first, unsigned IPA for free sideloading\) \| Электронный ветпаспорт питомца · `Swift` · звёзды: 0 · push: 2026-12-10
 - [VibeWave](https://github.com/Slipcast-dev/VibeWave) — Ретро-аудиоплеер для macOS в стиле Windows 95: MP3, FLAC, Ogg Opus/Vorbis, AAC/M4A, WAV, AIFF · Retro Windows 95–style audio player for macOS. Apple Silicon + Intel, 10-band EQ, ReplayGain, gapless, RU/EN, auto-update. · `Swift` · звёзды: 0 · push: 2026-12-09
 
-_Обновлено автоматически: 2026-12-19 10:07 UTC_
+_Обновлено автоматически: 2026-12-20 10:12 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
