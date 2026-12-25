@@ -89,14 +89,14 @@ Updated daily from public, non-archived repositories, excluding forks. Ordered b
 
 <!-- LATEST-PROJECTS-START -->
 
-- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac, iPad and iPhone + plugins: MindNotes Web Clipper, MindNotes GitHub, MindNotes Agents. Downloads for Apple silicon macOS 15+, iPadOS 18+ and iOS 26+ · `N/A` · stars: 1 · pushed: 2026-12-24
+- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac, iPad and iPhone + plugins: MindNotes Web Clipper, MindNotes GitHub, MindNotes Agents. Downloads for Apple silicon macOS 15+, iPadOS 18+ and iOS 26+ · `N/A` · stars: 1 · pushed: 2026-12-25
 - [Slipcast-dev.github.io](https://github.com/Slipcast-dev/Slipcast-dev.github.io) — Interactive 3D developer neural network portfolio \(RU/EN\): open-source macOS/iOS apps, AI agents, and automation. Automated GitHub project sync. · `JavaScript` · stars: 0 · pushed: 2026-12-23
 - [MyTorrent](https://github.com/Slipcast-dev/MyTorrent) — Minimalist native BitTorrent client for iPhone &amp; iPad \(SwiftUI + Rust librqbit\) · `Swift` · stars: 0 · pushed: 2026-12-23
 - [VetPassport](https://github.com/Slipcast-dev/VetPassport) — Digital Veterinary Pet Passport for iPhone 12+ \(SwiftUI, offline-first, unsigned IPA for free sideloading\) \| Электронный ветпаспорт питомца · `Swift` · stars: 0 · pushed: 2026-12-23
 - [Grizzly](https://github.com/Slipcast-dev/Grizzly) — Fast, calm reader and editor for Markdown, text and source code — tags, wikilinks, full-text search, syntax highlighting; native macOS app, portable Windows &amp; Linux builds · `Swift` · stars: 0 · pushed: 2026-12-22
 - [translator-Koto](https://github.com/Slipcast-dev/translator-Koto) — Koto · Slipcast-Dev — переводчик macOS / native macOS translator. Selection, OCR, Apple Translation &amp; optional Qwen, Chrome &amp; Safari. RU/EN docs. Apple Silicon alpha. · `Swift` · stars: 3 · pushed: 2026-12-20
 
-_Updated automatically: 2026-12-24 11:38 UTC_
+_Updated automatically: 2026-12-25 11:36 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
