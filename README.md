@@ -89,14 +89,14 @@ Updated daily from public, non-archived repositories, excluding forks. Ordered b
 
 <!-- LATEST-PROJECTS-START -->
 
+- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac, iPad and iPhone + plugins: MindNotes Web Clipper, MindNotes GitHub, MindNotes Agents. Downloads for Apple silicon macOS 15+, iPadOS 18+ and iOS 26+ · `N/A` · stars: 2 · pushed: 2026-12-29
 - [VibeWave](https://github.com/Slipcast-dev/VibeWave) — Ретро-аудиоплеер для macOS в стиле Windows 95: MP3, FLAC, Ogg Opus/Vorbis, AAC/M4A, WAV, AIFF · Retro Windows 95–style audio player for macOS. Apple Silicon + Intel, 10-band EQ, ReplayGain, gapless, RU/EN, auto-update. · `Swift` · stars: 0 · pushed: 2026-12-28
-- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac, iPad and iPhone + plugins: MindNotes Web Clipper, MindNotes GitHub, MindNotes Agents. Downloads for Apple silicon macOS 15+, iPadOS 18+ and iOS 26+ · `N/A` · stars: 2 · pushed: 2026-12-28
 - [translator-Koto](https://github.com/Slipcast-dev/translator-Koto) — Koto · Slipcast-Dev — переводчик macOS / native macOS translator. Selection, OCR, Apple Translation &amp; optional Qwen, Chrome &amp; Safari. RU/EN docs. Apple Silicon alpha. · `Swift` · stars: 3 · pushed: 2026-12-27
 - [Slipcast-dev.github.io](https://github.com/Slipcast-dev/Slipcast-dev.github.io) — Interactive 3D developer neural network portfolio \(RU/EN\): open-source macOS/iOS apps, AI agents, and automation. Automated GitHub project sync. · `JavaScript` · stars: 0 · pushed: 2026-12-27
 - [Grizzly](https://github.com/Slipcast-dev/Grizzly) — Fast, calm reader and editor for Markdown, text and source code — tags, wikilinks, full-text search, syntax highlighting; native macOS app, portable Windows &amp; Linux builds · `Swift` · stars: 0 · pushed: 2026-12-27
 - [MyTorrent](https://github.com/Slipcast-dev/MyTorrent) — Minimalist native BitTorrent client for iPhone &amp; iPad \(SwiftUI + Rust librqbit\) · `Swift` · stars: 0 · pushed: 2026-12-27
 
-_Updated automatically: 2026-12-28 13:17 UTC_
+_Updated automatically: 2026-12-29 12:42 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
