@@ -89,14 +89,14 @@ Updated daily from public, non-archived repositories, excluding forks. Ordered b
 
 <!-- LATEST-PROJECTS-START -->
 
-- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac, iPad and iPhone + plugins: MindNotes Web Clipper, MindNotes GitHub, MindNotes Agents. Downloads for Apple silicon macOS 15+, iPadOS 18+ and iOS 26+ · `N/A` · stars: 2 · pushed: 2026-12-29
-- [VibeWave](https://github.com/Slipcast-dev/VibeWave) — Ретро-аудиоплеер для macOS в стиле Windows 95: MP3, FLAC, Ogg Opus/Vorbis, AAC/M4A, WAV, AIFF · Retro Windows 95–style audio player for macOS. Apple Silicon + Intel, 10-band EQ, ReplayGain, gapless, RU/EN, auto-update. · `Swift` · stars: 0 · pushed: 2026-12-28
-- [translator-Koto](https://github.com/Slipcast-dev/translator-Koto) — Koto · Slipcast-Dev — переводчик macOS / native macOS translator. Selection, OCR, Apple Translation &amp; optional Qwen, Chrome &amp; Safari. RU/EN docs. Apple Silicon alpha. · `Swift` · stars: 3 · pushed: 2026-12-27
-- [Slipcast-dev.github.io](https://github.com/Slipcast-dev/Slipcast-dev.github.io) — Interactive 3D developer neural network portfolio \(RU/EN\): open-source macOS/iOS apps, AI agents, and automation. Automated GitHub project sync. · `JavaScript` · stars: 0 · pushed: 2026-12-27
-- [Grizzly](https://github.com/Slipcast-dev/Grizzly) — Fast, calm reader and editor for Markdown, text and source code — tags, wikilinks, full-text search, syntax highlighting; native macOS app, portable Windows &amp; Linux builds · `Swift` · stars: 0 · pushed: 2026-12-27
-- [MyTorrent](https://github.com/Slipcast-dev/MyTorrent) — Minimalist native BitTorrent client for iPhone &amp; iPad \(SwiftUI + Rust librqbit\) · `Swift` · stars: 0 · pushed: 2026-12-27
+- [MindNotes-Apple-Silicon](https://github.com/Slipcast-dev/MindNotes-Apple-Silicon) — MindNotes — a personal local knowledge base for Apple silicon Macs: pages, block editor, Notion-style databases. Личная локальная база знаний для Mac на Apple Silicon. arm64, macOS 15+ · `Swift` · stars: 0 · pushed: 2026-12-30
+- [MindNotes-Agents](https://github.com/Slipcast-dev/MindNotes-Agents) — MindNotes Agents — MCP plugin that lets AI agents on your Mac work with MindNotes · `Swift` · stars: 0 · pushed: 2026-12-30
+- [MindNotes](https://github.com/Slipcast-dev/MindNotes) — MindNotes — personal local knowledge base for Mac, iPad and iPhone. GitHub sync and AI agents are built in since 5.0; Web Clipper is a separate plugin. Downloads for Apple silicon macOS 15+, iPadOS 18+ and iOS 26+ · `N/A` · stars: 2 · pushed: 2026-12-30
+- [MindNotes-iPhone](https://github.com/Slipcast-dev/MindNotes-iPhone) — MindNotes for iPhone — pages, block editor, Notion-style databases and Lock Screen widgets; syncs with MindNotes for Mac and iPad · База знаний для iPhone. iOS 26+ · `Swift` · stars: 0 · pushed: 2026-12-30
+- [MindNotes-iPad](https://github.com/Slipcast-dev/MindNotes-iPad) — MindNotes for iPad — pages, block editor, Notion-style databases and Apple Pencil handwriting; syncs with MindNotes for Mac · База знаний для iPad с Apple Pencil. iPadOS 18+ · `Swift` · stars: 0 · pushed: 2026-12-30
+- [MindNotes-WebClipper](https://github.com/Slipcast-dev/MindNotes-WebClipper) — MindNotes Web Clipper: save articles, selections, bookmarks and screenshots from Safari and Chrome · Сохранение страниц из Safari и Chrome в MindNotes · `JavaScript` · stars: 0 · pushed: 2026-12-30
 
-_Updated automatically: 2026-12-29 12:42 UTC_
+_Updated automatically: 2026-12-30 11:57 UTC_
 
 <!-- LATEST-PROJECTS-END -->
 
